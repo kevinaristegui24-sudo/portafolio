@@ -94,4 +94,7 @@ input.error, textarea.error { border-color: var(—rojo); }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-}
+} 
+.redes-contacto { display: grid; gap: 12px; margin-bottom: 32px; }
+.sub { margin-bottom: 16px; }
+@media (min-width: 768px) { .redes-contacto { max-width: 560px; } }
