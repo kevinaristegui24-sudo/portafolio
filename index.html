@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang=“es”>
+<head>
+  <meta charset=“UTF-8”>
+  <meta name=“viewport” content=“width=device-width, initial-scale=1”>
+  <title>Kevin | Desarrollador web</title>
+  <link href=“https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap” rel=“stylesheet”>
+  <link rel=“stylesheet” href=“style.css”>
+</head>
+<body>
+  <header class=“header”>
+    <a class=“logo” href=“#inicio”>KEVIN<span>.</span></a>
+    <button class=“burger” id=“burger” aria-label=“Abrir menú” aria-expanded=“false”><i></i><i></i><i></i></button>
+    <nav class=“menu” id=“menu”>
+      <a href=“#inicio”>Inicio</a>
+      <a href=“#sobre-mi”>Sobre mí</a>
+      <a href=“#proyectos”>Proyectos</a>
+      <a href=“#contacto”>Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id=“inicio” class=“hero”>
+      <div class=“foto”>[TU FOTO]</div>
+      <h1>Hola, soy <span>Kevin</span></h1>
+      <p>Desarrollador web en formación. [TU FRASE: qué te gusta construir]</p>
+      <a class=“btn” href=“#proyectos”>Ver proyectos</a>
+    </section>
+
+    <section id=“sobre-mi” class=“seccion”>
+      <h2>Sobre mí</h2>
+      <p>[TU DESCRIPCIÓN: 2 o 3 líneas sobre vos.] Estudiante de 2° año de Desarrollo de Software.</p>
+      <h3>Habilidades</h3>
+      <ul class=“skills”><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git y GitHub</li><li>Figma</li></ul>
+      <div class=“redes”>
+        <a href=“#”>GitHub</a><a href=“#”>LinkedIn</a><a href=“#”>Instagram</a><a href=“#”>Email</a>
+      </div>
+    </section>
+
+    <section id=“proyectos” class=“seccion”>
+      <h2>Proyectos</h2>
+      <div class=“cards”>
+        <article class=“card”>
+          <div class=“img”>[IMAGEN]</div>
+          <h3>Proyecto 1</h3>
+          <p>[Descripción corta del proyecto]</p>
+          <a class=“btn” href=“#”>Ver proyecto</a>
+        </article>
+        <article class=“card”>
+          <div class=“img”>[IMAGEN]</div>
+          <h3>Proyecto 2</h3>
+          <p>[Descripción corta del proyecto]</p>
+          <a class=“btn” href=“#”>Ver proyecto</a>
+        </article>
+      </div>
+    </section>
+
+    <section id=“contacto” class=“seccion”>
+      <h2>Comunicate conmigo</h2>
+      <p>Escribime y te respondo a la brevedad.</p>
+      <form id=“form” novalidate>
+        <label>Nombre<input type=“text” id=“nombre” autocomplete=“name”></label>
+        <label>Email<input type=“email” id=“email” autocomplete=“email”></label>
+        <label>Mensaje<textarea id=“mensaje” rows=“5”></textarea></label>
+        <button type=“submit” class=“btn”>Enviar</button>
+        <p id=“aviso” role=“status”></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class=“footer”>© 2026 Kevin</footer>
+  <script src=“script.js”></script>
+</body>
+</html>
