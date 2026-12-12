@@ -1,81 +1,100 @@
 <!DOCTYPE html>
-<html lang=“es”>
+<html lang="es">
 <head>
-  <meta charset=“UTF-8”>
-  <meta name=“viewport” content=“width=device-width, initial-scale=1”>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kevin Aristegui | Desarrollador web</title>
-  <link href=“https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap” rel=“stylesheet”>
-  <link rel=“stylesheet” href=“style.css”>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class=“header”>
-    <a class=“logo” href=“#inicio”>KEVIN<span>.</span></a>
-    <button class=“burger” id=“burger” aria-label=“Abrir menú” aria-expanded=“false”><i></i><i></i><i></i></button>
-    <nav class=“menu” id=“menu”>
-      <a href=“#inicio”>Inicio</a>
-      <a href=“#sobre-mi”>Sobre mí</a>
-      <a href=“#proyectos”>Proyectos</a>
-      <a href=“#contacto”>Contacto</a>
+  <header class="header">
+    <a class="logo" href="#inicio">KEVIN<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="menu" id="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
     </nav>
   </header>
 
   <main>
-    <section id=“inicio” class=“hero”>
-      <div class=“foto”>[TU FOTO]</div>
+    <section id="inicio" class="hero">
+      <!-- Foto destacada del perfil en la sección de inicio -->
+      <img class="foto" src="imagenes/perfil.webp" alt="Foto de Kevin Aristegui">
+      <p class="hero-eyebrow">Desarrollador web</p>
       <h1>Hola, soy <span>Kevin</span></h1>
-      <p>Desarrollador web en formación. [TU FRASE: qué te gusta construir]</p>
-      <a class=“btn” href=“#proyectos”>Ver proyectos</a>
+      <p>Un estudiante de desarrollo de software que busca aprender y mejorar</p>
+      <a class="btn" href="#proyectos">Ver proyectos</a>
     </section>
 
-    <section id=“sobre-mi” class=“seccion”>
+    <section id="sobre-mi" class="seccion sobre-mi">
       <h2>Sobre mí</h2>
-      <p>[TU DESCRIPCIÓN: 2 o 3 líneas sobre vos.] Estudiante de 2° año de Desarrollo de Software.</p>
+      <!-- Foto y presentación agrupadas para adaptar la sección a cada pantalla -->
+      <div class="sobre-mi-intro">
+        <img class="foto foto-sobre-mi" src="imagenes/perfil.webp" alt="Foto de Kevin Aristegui">
+        <p>Mi nombre es Kevin Aristegui, soy una persona con ganas de aprender, crecer y superarme día a día. Actualmente estoy estudiando la Tecnicatura Superior en Desarrollo de Software, una carrera que me permite adquirir nuevos conocimientos y desarrollar habilidades en el mundo de la tecnología y la programación.</p>
+      </div>
       <h3>Habilidades</h3>
-      <ul class=“skills”><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git y GitHub</li><li>Figma</li></ul>
-      <div class=“redes”>
-        <a href=“#”>GitHub</a><a href=“#”>Whatsapp</a><a href=“#”>Instagram</a><a href=“#”>Email</a>
+      <ul class="skills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git y GitHub</li><li>Figma</li></ul>
+      <div class="redes">
+        <!-- Íconos de redes para mantener el estilo visual de la sección -->
+        <a href="https://github.com/kevinaristegui24-sudo" target="_blank" rel="noopener noreferrer"><img src="imagenes/github.png" alt="" class="red-social">GitHub</a>
+        <a href="https://wa.me/5492245421819" target="_blank" rel="noopener noreferrer"><img src="imagenes/whatsapp.avif" alt="" class="red-social">Whatsapp</a>
+        <a href="https://instagram.com/_kevin_aristegui_" target="_blank" rel="noopener noreferrer"><img src="imagenes/instagram.avif" alt="" class="red-social">Instagram</a>
+        <a href="mailto:kevinaristegui24@gmail.com"><img src="imagenes/gmail.png" alt="" class="red-social">Email</a>
       </div>
     </section>
 
-    <section id=“proyectos” class=“seccion”>
+    <section id="proyectos" class="seccion">
       <h2>Proyectos</h2>
-      <div class=“cards”>
-        <article class=“card”>
-          <div class=“img”>[IMAGEN]</div>
-          <h3>Proyecto 1</h3>
-          <p>[Descripción corta del proyecto]</p>
-          <a class=“btn” href=“#”>Ver proyecto</a>
+      <div class="cards">
+        <article class="card">
+          <!-- Captura del calendario musical -->
+          <div class="img"><img class="proyecto-imagen" src="imagenes/calendario-musica.png" alt="Vista previa del calendario de música"></div>
+          <h3>Calendario de música</h3>
+          <p>Cronograma para que los músicos se organicen y sepan cuándo les toca</p>
         </article>
-        <article class=“card”>
-          <div class=“img”>[IMAGEN]</div>
-          <h3>Proyecto 2</h3>
-          <p>[Descripción corta del proyecto]</p>
-          <a class=“btn” href=“#”>Ver proyecto</a>
+        <article class="card">
+          <!-- Vista en escala de grises para indicar que el proyecto sigue en proceso -->
+          <div class="img proyecto-pendiente">
+            <span class="estado-proyecto">En proceso</span>
+          </div>
+          <h3>Calendario de sonidistas</h3>
+          <p>Proyecto para organizar el calendario de los sonidistas.</p>
         </article>
       </div>
     </section>
 
-    <section id=“contacto” class=“seccion”>
-     <h2>Seguime y hablame</h2>
-    <p>Mis redes</p>
-     <div class=“redes-contacto”>
-       <a class=“btn” href=“https://instagram.com/_kevin_aristegui_”>Instagram</a>
-       <a class=“btn” href=“https://github.com/kevinaristegui24-sudo”>GitHub</a>
-       <a class=“btn” href=“https://wa.me/5492245421819”>WhatsApp</a>
-       <a class=“btn” href=“mailto:kevinaristegui24@gmail.com”>Mail</a>
-     </div>
-     <h3 class=“sub”>¿Querés dejarme algún mensaje?</h3>
-      <form id=“form” novalidate>
-        <label>Nombre<input type=“text” id=“nombre” autocomplete=“name”></label>
-        <label>Email<input type=“email” id=“email” autocomplete=“email”></label>
-        <label>Mensaje<textarea id=“mensaje” rows=“5”></textarea></label>
-        <button type=“submit” class=“btn”>Enviar</button>
-        <p id=“aviso” role=“status”></p>
-      </form>
+    <section id="contacto" class="seccion contacto">
+      <h2>Seguime y hablame</h2>
+      <!-- Redes y formulario en columnas amplias, apiladas en celular -->
+      <div class="contacto-grid">
+        <div class="redes-contacto">
+          <p>Mis redes</p>
+          <!-- Botones con los íconos oficiales de cada red -->
+          <a class="btn red-social-btn" href="https://instagram.com/_kevin_aristegui_"><img src="imagenes/instagram.avif" alt="" class="red-social">Instagram</a>
+          <a class="btn red-social-btn" href="https://github.com/kevinaristegui24-sudo"><img src="imagenes/github.png" alt="" class="red-social">GitHub</a>
+          <a class="btn red-social-btn" href="https://wa.me/5492245421819"><img src="imagenes/whatsapp.avif" alt="" class="red-social">WhatsApp</a>
+          <a class="btn red-social-btn" href="mailto:kevinaristegui24@gmail.com"><img src="imagenes/gmail.png" alt="" class="red-social">Mail</a>
+        </div>
+        <div class="formulario">
+          <h3 class="sub">¿Querés dejarme algún mensaje?</h3>
+          <form id="form" novalidate>
+            <label>Nombre<input type="text" id="nombre" autocomplete="name"></label>
+            <label>Email<input type="email" id="email" autocomplete="email"></label>
+            <label>Mensaje<textarea id="mensaje" rows="5"></textarea></label>
+            <button type="submit" class="btn">Enviar</button>
+            <p id="aviso" role="status"></p>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class=“footer”>© 2026 Kevin</footer>
-  <script src=“script.js”></script>
+  <footer class="footer">© 2026 Kevin</footer>
+  <script src="script.js"></script>
 </body>
 </html>
+
